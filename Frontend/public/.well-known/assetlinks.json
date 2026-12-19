@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.soler_system_hthe.twa",
+      "sha256_cert_fingerprints": [
+        "D6:45:4E:04:EB:CA:FC:28:34:E3:AF:CB:E8:40:B4:61:F5:34:D6:4E:F6:6F:46:3E:41:8F:A9:32:8F:12:9D:1F"
+      ]
+    }
+  }
+]
